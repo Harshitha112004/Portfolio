@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harshitha Naga Sai | Portfolio</title>
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #1e3a8a;
+      color: white;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    header nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    header nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+    h2 {
+      color: #1e3a8a;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #ddd;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+    .hero {
+      text-align: center;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+    .links a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+    .skills, .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      background: #e5e7eb;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    a {
+      color: #2563eb;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Harshitha Naga Sai</h1>
+    <p>B.Tech in Computer Science (AI) | Aspiring AI/ML & Cloud Developer</p>
+    <div class="links">
+      <a href="mailto:harshithanagasai@gmail.com">Email</a>
+      <a href="tel:+917569483393">Phone</a>
+      <a href="https://www.linkedin.com/in/rambha-harshitha-naga-sai-57b279259" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Harshitha112004" target="_blank">GitHub</a>
+      <a href="https://leetcode.com/profile/account/" target="_blank">LeetCode</a>
+      <a href="https://www.hackerrank.com/22A31A4379" target="_blank">HackerRank</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am currently pursuing B.Tech in Computer Science (Artificial Intelligence) at Pragati Engineering College.
+      I have hands-on experience in Python, SQL, Web Development, and Cloud Technologies. Passionate about solving problems with AI, Data Science, and Cloud-based solutions.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><b>B.Tech CSE (AI)</b> – Pragati Engineering College (2022–2026) – CGPA: 7.93</li>
+      <li><b>Intermediate (MPC)</b> – Career Point Junior College (2020–2022) – 70%</li>
+      <li><b>SSC</b> – Sri Gowthami Smart School (2019–2020) – 85%</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="card">Python</div>
+      <div class="card">MySQL</div>
+      <div class="card">HTML & CSS</div>
+      <div class="card">GitHub</div>
+      <div class="card">Power BI</div>
+      <div class="card">VS Code</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="card">
+        <h3>Chess Board</h3>
+        <p>Small game built using HTML & CSS with 80% accuracy.</p>
+        <a href="https://github.com/Harshitha112004/python-/blob/main/grid2.html" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        <h3>HTML Grid</h3>
+        <p>Grid of different languages using HTML.</p>
+        <a href="https://github.com/Harshitha112004/python-/blob/main/grid2.html" target="_blank">View Project</a>
+      </div>
+      <div class="card">
+        <h3>AI-Powered Resume Builder</h3>
+        <p>AI-driven project for generating resumes.</p>
+        <a href="https://github.com/Harshitha112004/AI-Powered-Resume-Builder.git" target="_blank">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul>
+      <li>AWS - Cloud Foundation</li>
+      <li>NPTEL - Python for Data Science</li>
+      <li>Edx - Data Science with Python</li>
+      <li>Zscaler - Zero Trust Associate</li>
+      <li>Salesforce - AI Associate</li>
+    </ul>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <h2>Achievements & Leadership</h2>
+    <ul>
+      <li>Won several awards in singing competitions.</li>
+      <li>Active participation in NACC at college.</li>
+      <li>Team Leader in a project and Silver Medal in Tech Fusion.</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:harshithanagasai@gmail.com">harshithanagasai@gmail.com</a></p>
+    <p>Phone: <a href="tel:+917569483393">+91 75694 83393</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Harshitha Naga Sai. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
